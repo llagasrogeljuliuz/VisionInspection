@@ -1,0 +1,1482 @@
+[2026-12-08 01:18:00] ==================================
+[2026-12-08 01:18:00] Rotary Visual Inspection Started
+[2026-12-08 01:18:00] Version 1.0
+[2026-12-08 01:18:00] ==================================
+[2026-12-08 01:18:00] System Initialization
+[2026-12-08 01:18:00] Settings Loaded
+[2026-12-08 01:18:02] Main Window Opened
+[2026-12-08 01:21:39] STATE -> STOPPED
+[2026-12-08 01:21:42] ==================================
+[2026-12-08 01:21:42] Rotary Visual Inspection Started
+[2026-12-08 01:21:42] Version 1.0
+[2026-12-08 01:21:42] ==================================
+[2026-12-08 01:21:42] System Initialization
+[2026-12-08 01:21:42] Settings Loaded
+[2026-12-08 01:21:42] Main Window Opened
+[2026-12-08 01:23:55] STATE -> STOPPED
+[2026-12-08 01:37:17] ==================================
+[2026-12-08 01:37:17] Rotary Visual Inspection Started
+[2026-12-08 01:37:17] Version 1.0
+[2026-12-08 01:37:17] ==================================
+[2026-12-08 01:37:17] System Initialization
+[2026-12-08 01:37:17] Settings Loaded
+[2026-12-08 01:37:18] Main Window Opened
+[2026-12-08 01:37:41] STATE -> RUNNING
+[2026-12-08 01:37:51] STATE -> STOPPED
+[2026-12-08 01:37:52] STATE -> RUNNING
+[2026-12-08 01:37:56] STATE -> STOPPED
+[2026-12-08 01:37:57] STATE -> RUNNING
+[2026-12-08 01:38:11] MANUAL INSPECTION
+[2026-12-08 01:38:11] STATE -> INSPECTING
+[2026-12-08 01:38:11] Result=NO_PART Confidence=0.00% CycleTime=0.009s
+[2026-12-08 01:38:11] STATE -> READY
+[2026-12-08 01:38:13] STATE -> STOPPED
+[2026-12-08 01:38:14] STATE -> STOPPED
+[2026-12-08 01:38:14] STATE -> STOPPED
+[2026-12-08 01:38:14] STATE -> STOPPED
+[2026-12-08 01:38:17] STATE -> RUNNING
+[2026-12-08 01:38:56] STATE -> RUNNING
+[2026-12-08 01:38:59] STATE -> STOPPED
+[2026-12-08 01:39:01] STATE -> RUNNING
+[2026-12-08 01:39:04] STATE -> STOPPED
+[2026-12-08 01:39:05] STATE -> STOPPED
+[2026-12-08 01:40:39] ==================================
+[2026-12-08 01:40:39] Rotary Visual Inspection Started
+[2026-12-08 01:40:39] Version 1.0
+[2026-12-08 01:40:39] ==================================
+[2026-12-08 01:40:39] System Initialization
+[2026-12-08 01:40:39] Settings Loaded
+[2026-12-08 01:40:39] APPLICATION ERROR
+[2026-12-08 01:40:39] Traceback (most recent call last):
+  File "c:\Users\zbvvhm\OneDrive - onsemi\Desktop\VisualInspectionApp\main.py", line 186, in <module>
+    main()
+    ~~~~^^
+  File "c:\Users\zbvvhm\OneDrive - onsemi\Desktop\VisualInspectionApp\main.py", line 168, in main
+    window = MainWindow()
+  File "c:\Users\zbvvhm\OneDrive - onsemi\Desktop\VisualInspectionApp\main_window.py", line 67, in __init__
+    self.connect_signals()
+    ~~~~~~~~~~~~~~~~~~~~^^
+  File "c:\Users\zbvvhm\OneDrive - onsemi\Desktop\VisualInspectionApp\main_window.py", line 233, in connect_signals
+    self.main_page.video_label.roi_changed.connect(
+    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AttributeError: 'PySide6.QtWidgets.QLabel' object has no attribute 'roi_changed'
+
+[2026-12-08 01:43:10] ==================================
+[2026-12-08 01:43:10] Rotary Visual Inspection Started
+[2026-12-08 01:43:10] Version 1.0
+[2026-12-08 01:43:10] ==================================
+[2026-12-08 01:43:10] System Initialization
+[2026-12-08 01:43:10] Settings Loaded
+[2026-12-08 01:43:10] Main Window Opened
+[2026-12-08 01:43:15] STATE -> RUNNING
+[2026-12-08 01:43:39] STATE -> STOPPED
+[2026-12-08 01:43:56] STATE -> RUNNING
+[2026-12-08 01:44:03] STATE -> STOPPED
+[2026-12-08 01:44:07] STATE -> STOPPED
+[2026-12-08 01:44:21] ==================================
+[2026-12-08 01:44:21] Rotary Visual Inspection Started
+[2026-12-08 01:44:21] Version 1.0
+[2026-12-08 01:44:21] ==================================
+[2026-12-08 01:44:21] System Initialization
+[2026-12-08 01:44:21] Settings Loaded
+[2026-12-08 01:44:21] Main Window Opened
+[2026-12-08 01:44:26] STATE -> RUNNING
+[2026-12-08 01:44:51] STATE -> STOPPED
+[2026-12-08 01:45:30] ==================================
+[2026-12-08 01:45:30] Rotary Visual Inspection Started
+[2026-12-08 01:45:30] Version 1.0
+[2026-12-08 01:45:30] ==================================
+[2026-12-08 01:45:30] System Initialization
+[2026-12-08 01:45:30] Settings Loaded
+[2026-12-08 01:45:30] Main Window Opened
+[2026-12-08 01:45:34] STATE -> RUNNING
+[2026-12-08 01:46:16] STATE -> STOPPED
+[2026-12-08 01:46:25] STATE -> RUNNING
+[2026-12-08 01:46:35] STATE -> STOPPED
+[2026-12-08 01:48:01] ==================================
+[2026-12-08 01:48:01] Rotary Visual Inspection Started
+[2026-12-08 01:48:01] Version 1.0
+[2026-12-08 01:48:01] ==================================
+[2026-12-08 01:48:01] System Initialization
+[2026-12-08 01:48:01] Settings Loaded
+[2026-12-08 01:48:01] Main Window Opened
+[2026-12-08 01:48:04] STATE -> RUNNING
+[2026-12-08 01:48:13] STATE -> STOPPED
+[2026-12-08 01:54:25] ==================================
+[2026-12-08 01:54:25] Rotary Visual Inspection Started
+[2026-12-08 01:54:25] Version 1.0
+[2026-12-08 01:54:25] ==================================
+[2026-12-08 01:54:25] System Initialization
+[2026-12-08 01:54:25] Settings Loaded
+[2026-12-08 01:54:26] Main Window Opened
+[2026-12-08 01:54:29] STATE -> RUNNING
+[2026-12-08 01:54:42] STATE -> STOPPED
+[2026-12-08 01:54:43] STATE -> STOPPED
+[2026-12-08 01:54:48] STATE -> RUNNING
+[2026-12-08 01:54:59] STATE -> STOPPED
+[2026-12-08 01:55:03] STATE -> RUNNING
+[2026-12-08 01:55:07] STATE -> STOPPED
+[2026-12-08 01:57:20] STATE -> RUNNING
+[2026-12-08 01:57:30] STATE -> STOPPED
+[2026-12-08 01:57:31] STATE -> STOPPED
+[2026-12-08 01:57:32] STATE -> RUNNING
+[2026-12-08 01:57:38] STATE -> STOPPED
+[2026-12-08 01:57:56] STATE -> RUNNING
+[2026-12-08 01:58:00] STATE -> STOPPED
+[2026-12-08 01:58:02] STATE -> STOPPED
+[2026-12-08 01:58:03] STATE -> STOPPED
+[2026-12-08 01:58:05] STATE -> STOPPED
+[2026-12-08 02:30:09] ==================================
+[2026-12-08 02:30:09] Rotary Visual Inspection Started
+[2026-12-08 02:30:09] Version 1.0
+[2026-12-08 02:30:09] ==================================
+[2026-12-08 02:30:09] System Initialization
+[2026-12-08 02:30:10] Settings Loaded
+[2026-12-08 02:30:10] Main Window Opened
+[2026-12-08 02:30:33] STATE -> IDLE
+[2026-12-08 02:30:37] STATE -> READY
+[2026-12-08 02:30:57] STATISTICS RESET
+[2026-12-08 02:30:58] STATE -> INSPECTING
+[2026-12-08 02:30:58] APPLICATION ERROR
+[2026-12-08 02:30:58] Traceback (most recent call last):
+  File "c:\Users\zbvvhm\OneDrive - onsemi\Desktop\VisualInspectionApp\main_window.py", line 330, in manual_inspection
+    self.inspection_engine.trigger_inspection(
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^
+        self.current_frame
+        ^^^^^^^^^^^^^^^^^^
+    )
+    ^
+  File "c:\Users\zbvvhm\OneDrive - onsemi\Desktop\VisualInspectionApp\vision\inspection_engine.py", line 355, in trigger_inspection
+    self.inspect_frame(frame)
+    ~~~~~~~~~~~~~~~~~~^^^^^^^
+  File "c:\Users\zbvvhm\OneDrive - onsemi\Desktop\VisualInspectionApp\vision\inspection_engine.py", line 211, in inspect_frame
+    image_matching_engine
+    ~~~~~~~~~~~~~~~~~~~~~
+    .full_inspection(
+    ~~~~~~~~~~~~~~~~^
+        self.recipe_name,
+        ^^^^^^^^^^^^^^^^^
+        frame,
+        ^^^^^^
+        self.roi
+        ^^^^^^^^
+    )
+    ^
+  File "c:\Users\zbvvhm\OneDrive - onsemi\Desktop\VisualInspectionApp\vision\image_matching_engine.py", line 319, in full_inspection
+    if not self.part_present(
+           ~~~~~~~~~~~~~~~~~^
+            roi_image
+            ^^^^^^^^^
+    ):
+    ^
+  File "c:\Users\zbvvhm\OneDrive - onsemi\Desktop\VisualInspectionApp\vision\image_matching_engine.py", line 294, in part_present
+    gray = self.to_gray(
+        image
+    )
+  File "c:\Users\zbvvhm\OneDrive - onsemi\Desktop\VisualInspectionApp\vision\image_matching_engine.py", line 63, in to_gray
+    return cv2.cvtColor(
+           ~~~~~~~~~~~~^
+        image,
+        ^^^^^^
+        cv2.COLOR_BGR2GRAY
+        ^^^^^^^^^^^^^^^^^^
+    )
+    ^
+cv2.error: OpenCV(5.0.0) D:\a\opencv-python\opencv-python\opencv\modules\imgproc\src\color.cpp:199: error: (-215:Assertion failed) !_src.empty() in function 'cv::cvtColor'
+
+
+[2026-12-08 02:31:03] STATE -> IDLE
+[2026-12-08 02:31:12] STATE -> IDLE
+[2026-12-08 02:31:13] STATE -> READY
+[2026-12-08 02:31:15] STATE -> IDLE
+[2026-12-08 02:31:16] STATISTICS RESET
+[2026-12-08 02:31:16] STATISTICS RESET
+[2026-12-08 02:31:18] STATE -> IDLE
+[2026-12-08 02:31:58] ==================================
+[2026-12-08 02:31:58] Rotary Visual Inspection Started
+[2026-12-08 02:31:58] Version 1.0
+[2026-12-08 02:31:58] ==================================
+[2026-12-08 02:31:58] System Initialization
+[2026-12-08 02:31:58] Settings Loaded
+[2026-12-08 02:31:58] Main Window Opened
+[2026-12-08 02:32:07] STATE -> IDLE
+[2026-12-08 02:35:14] ==================================
+[2026-12-08 02:35:14] Rotary Visual Inspection Started
+[2026-12-08 02:35:14] Version 1.0
+[2026-12-08 02:35:14] ==================================
+[2026-12-08 02:35:14] System Initialization
+[2026-12-08 02:35:14] Settings Loaded
+[2026-12-08 02:35:14] Main Window Opened
+[2026-12-08 02:35:21] STATE -> IDLE
+[2026-12-08 02:47:24] ==================================
+[2026-12-08 02:47:24] Rotary Visual Inspection Started
+[2026-12-08 02:47:24] Version 1.0
+[2026-12-08 02:47:24] ==================================
+[2026-12-08 02:47:24] System Initialization
+[2026-12-08 02:47:24] Settings Loaded
+[2026-12-08 02:47:27] Main Window Opened
+[2026-12-08 02:49:35] STATE -> IDLE
+[2026-12-08 03:01:55] ==================================
+[2026-12-08 03:01:55] Rotary Visual Inspection Started
+[2026-12-08 03:01:55] Version 1.0
+[2026-12-08 03:01:55] ==================================
+[2026-12-08 03:01:55] System Initialization
+[2026-12-08 03:01:55] Settings Loaded
+[2026-12-08 03:01:57] Main Window Opened
+[2026-12-08 03:03:26] STATE -> IDLE
+[2026-12-08 03:03:45] ==================================
+[2026-12-08 03:03:45] Rotary Visual Inspection Started
+[2026-12-08 03:03:45] Version 1.0
+[2026-12-08 03:03:45] ==================================
+[2026-12-08 03:03:45] System Initialization
+[2026-12-08 03:03:45] Settings Loaded
+[2026-12-08 03:03:47] Main Window Opened
+[2026-12-08 03:04:46] STATE -> IDLE
+[2026-12-08 03:38:05] ==================================
+[2026-12-08 03:38:05] Rotary Visual Inspection Started
+[2026-12-08 03:38:05] Version 1.0
+[2026-12-08 03:38:05] ==================================
+[2026-12-08 03:38:05] System Initialization
+[2026-12-08 03:38:05] Settings Loaded
+[2026-12-08 03:38:07] Main Window Opened
+[2026-12-08 03:40:21] STATE -> IDLE
+[2026-12-08 03:40:33] ==================================
+[2026-12-08 03:40:33] Rotary Visual Inspection Started
+[2026-12-08 03:40:33] Version 1.0
+[2026-12-08 03:40:33] ==================================
+[2026-12-08 03:40:33] System Initialization
+[2026-12-08 03:40:33] Settings Loaded
+[2026-12-08 03:40:36] Main Window Opened
+[2026-12-08 03:41:40] STATE -> IDLE
+[2026-12-08 03:43:46] ==================================
+[2026-12-08 03:43:46] Rotary Visual Inspection Started
+[2026-12-08 03:43:46] Version 1.0
+[2026-12-08 03:43:46] ==================================
+[2026-12-08 03:43:46] System Initialization
+[2026-12-08 03:43:46] Settings Loaded
+[2026-12-08 03:43:48] Main Window Opened
+[2026-12-08 03:44:03] STATE -> IDLE
+[2026-12-08 03:46:33] ==================================
+[2026-12-08 03:46:33] Rotary Visual Inspection Started
+[2026-12-08 03:46:33] Version 1.0
+[2026-12-08 03:46:33] ==================================
+[2026-12-08 03:46:33] System Initialization
+[2026-12-08 03:46:33] Settings Loaded
+[2026-12-08 03:46:36] Main Window Opened
+[2026-12-08 03:46:39] STATE -> CAMERA_READY
+[2026-12-08 03:46:52] STATE -> CAMERA_READY
+[2026-12-08 03:47:06] STATE -> IDLE
+[2026-12-08 03:48:33] ==================================
+[2026-12-08 03:48:33] Rotary Visual Inspection Started
+[2026-12-08 03:48:33] Version 1.0
+[2026-12-08 03:48:33] ==================================
+[2026-12-08 03:48:33] System Initialization
+[2026-12-08 03:48:33] Settings Loaded
+[2026-12-08 03:48:36] Main Window Opened
+[2026-12-08 03:48:39] STATE -> CAMERA_READY
+[2026-12-08 03:48:53] STATE -> CAMERA_READY
+[2026-12-08 03:49:01] STATE -> IDLE
+[2026-12-08 03:52:10] ==================================
+[2026-12-08 03:52:10] Rotary Visual Inspection Started
+[2026-12-08 03:52:10] Version 1.0
+[2026-12-08 03:52:10] ==================================
+[2026-12-08 03:52:10] System Initialization
+[2026-12-08 03:52:10] Settings Loaded
+[2026-12-08 03:52:12] APPLICATION ERROR
+[2026-12-08 03:52:12] Traceback (most recent call last):
+  File "c:\Users\zbvvhm\OneDrive - onsemi\Desktop\VisualInspectionApp\main.py", line 186, in <module>
+    main()
+    ~~~~^^
+  File "c:\Users\zbvvhm\OneDrive - onsemi\Desktop\VisualInspectionApp\main.py", line 168, in main
+    window = MainWindow()
+  File "c:\Users\zbvvhm\OneDrive - onsemi\Desktop\VisualInspectionApp\main_window.py", line 67, in __init__
+    self.connect_signals()
+    ~~~~~~~~~~~~~~~~~~~~^^
+  File "c:\Users\zbvvhm\OneDrive - onsemi\Desktop\VisualInspectionApp\main_window.py", line 327, in connect_signals
+    self.main_page.video_label.roi_changed.connect(
+    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AttributeError: 'PySide6.QtWidgets.QLabel' object has no attribute 'roi_changed'
+
+[2026-12-08 03:53:05] ==================================
+[2026-12-08 03:53:05] Rotary Visual Inspection Started
+[2026-12-08 03:53:05] Version 1.0
+[2026-12-08 03:53:05] ==================================
+[2026-12-08 03:53:05] System Initialization
+[2026-12-08 03:53:05] Settings Loaded
+[2026-12-08 03:53:07] APPLICATION ERROR
+[2026-12-08 03:53:07] Traceback (most recent call last):
+  File "c:\Users\zbvvhm\OneDrive - onsemi\Desktop\VisualInspectionApp\main.py", line 186, in <module>
+    main()
+    ~~~~^^
+  File "c:\Users\zbvvhm\OneDrive - onsemi\Desktop\VisualInspectionApp\main.py", line 168, in main
+    window = MainWindow()
+  File "c:\Users\zbvvhm\OneDrive - onsemi\Desktop\VisualInspectionApp\main_window.py", line 67, in __init__
+    self.connect_signals()
+    ~~~~~~~~~~~~~~~~~~~~^^
+  File "c:\Users\zbvvhm\OneDrive - onsemi\Desktop\VisualInspectionApp\main_window.py", line 327, in connect_signals
+    self.main_page.video_label.roi_changed.connect(
+    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AttributeError: 'PySide6.QtWidgets.QLabel' object has no attribute 'roi_changed'
+
+[2026-12-08 03:54:38] ==================================
+[2026-12-08 03:54:38] Rotary Visual Inspection Started
+[2026-12-08 03:54:38] Version 1.0
+[2026-12-08 03:54:38] ==================================
+[2026-12-08 03:54:38] System Initialization
+[2026-12-08 03:54:38] Settings Loaded
+[2026-12-08 03:54:40] Main Window Opened
+[2026-12-08 03:54:44] STATE -> CAMERA_READY
+[2026-12-08 03:54:57] STATE -> CAMERA_READY
+[2026-12-08 03:55:14] STATE -> IDLE
+[2026-12-08 03:59:14] ==================================
+[2026-12-08 03:59:14] Rotary Visual Inspection Started
+[2026-12-08 03:59:14] Version 1.0
+[2026-12-08 03:59:14] ==================================
+[2026-12-08 03:59:14] System Initialization
+[2026-12-08 03:59:14] Settings Loaded
+[2026-12-08 03:59:17] Main Window Opened
+[2026-12-08 03:59:20] STATE -> CAMERA_READY
+[2026-12-08 03:59:31] STATE -> CAMERA_READY
+[2026-12-08 03:59:37] STATE -> IDLE
+[2026-12-08 04:02:18] ==================================
+[2026-12-08 04:02:18] Rotary Visual Inspection Started
+[2026-12-08 04:02:18] Version 1.0
+[2026-12-08 04:02:18] ==================================
+[2026-12-08 04:02:18] System Initialization
+[2026-12-08 04:02:18] Settings Loaded
+[2026-12-08 04:02:20] Main Window Opened
+[2026-12-08 04:02:23] STATE -> CAMERA_READY
+[2026-12-08 04:02:47] STATE -> CAMERA_READY
+[2026-12-08 04:02:52] STATE -> IDLE
+[2026-12-08 04:03:06] ==================================
+[2026-12-08 04:03:06] Rotary Visual Inspection Started
+[2026-12-08 04:03:06] Version 1.0
+[2026-12-08 04:03:06] ==================================
+[2026-12-08 04:03:06] System Initialization
+[2026-12-08 04:03:06] Settings Loaded
+[2026-12-08 04:03:09] Main Window Opened
+[2026-12-08 04:03:12] STATE -> CAMERA_READY
+[2026-12-08 04:03:23] STATE -> IDLE
+[2026-12-08 04:03:49] ==================================
+[2026-12-08 04:03:49] Rotary Visual Inspection Started
+[2026-12-08 04:03:49] Version 1.0
+[2026-12-08 04:03:49] ==================================
+[2026-12-08 04:03:49] System Initialization
+[2026-12-08 04:03:49] Settings Loaded
+[2026-12-08 04:03:52] Main Window Opened
+[2026-12-08 04:03:54] STATE -> CAMERA_READY
+[2026-12-08 04:04:13] STATE -> IDLE
+[2026-12-08 04:08:52] ==================================
+[2026-12-08 04:08:52] Rotary Visual Inspection Started
+[2026-12-08 04:08:52] Version 1.0
+[2026-12-08 04:08:52] ==================================
+[2026-12-08 04:08:52] System Initialization
+[2026-12-08 04:08:52] Settings Loaded
+[2026-12-08 04:08:54] Main Window Opened
+[2026-12-08 04:08:57] STATE -> CAMERA_READY
+[2026-12-08 04:09:06] STATE -> IDLE
+[2026-12-08 04:10:30] ==================================
+[2026-12-08 04:10:30] Rotary Visual Inspection Started
+[2026-12-08 04:10:30] Version 1.0
+[2026-12-08 04:10:30] ==================================
+[2026-12-08 04:10:30] System Initialization
+[2026-12-08 04:10:30] Settings Loaded
+[2026-12-08 04:10:33] Main Window Opened
+[2026-12-08 04:10:36] STATE -> CAMERA_READY
+[2026-12-08 04:10:56] STATE -> CAMERA_READY
+[2026-12-08 04:11:15] STATE -> IDLE
+[2026-12-08 04:11:38] ==================================
+[2026-12-08 04:11:38] Rotary Visual Inspection Started
+[2026-12-08 04:11:38] Version 1.0
+[2026-12-08 04:11:38] ==================================
+[2026-12-08 04:11:38] System Initialization
+[2026-12-08 04:11:38] Settings Loaded
+[2026-12-08 04:11:40] Main Window Opened
+[2026-12-08 04:11:43] STATE -> CAMERA_READY
+[2026-12-08 04:11:53] STATE -> CAMERA_READY
+[2026-12-08 04:12:04] STATE -> IDLE
+[2026-12-08 04:14:14] ==================================
+[2026-12-08 04:14:14] Rotary Visual Inspection Started
+[2026-12-08 04:14:14] Version 1.0
+[2026-12-08 04:14:14] ==================================
+[2026-12-08 04:14:14] System Initialization
+[2026-12-08 04:14:14] Settings Loaded
+[2026-12-08 04:14:16] Main Window Opened
+[2026-12-08 04:14:19] STATE -> CAMERA_READY
+[2026-12-08 04:14:41] STATE -> CAMERA_READY
+[2026-12-08 04:15:04] STATE -> IDLE
+[2026-12-08 10:33:55] ==================================
+[2026-12-08 10:33:55] Rotary Visual Inspection Started
+[2026-12-08 10:33:55] Version 1.0
+[2026-12-08 10:33:55] ==================================
+[2026-12-08 10:33:55] System Initialization
+[2026-12-08 10:33:55] Settings Loaded
+[2026-12-08 10:33:58] Main Window Opened
+[2026-12-08 10:34:02] STATE -> CAMERA_READY
+[2026-12-08 10:35:08] STATE -> IDLE
+[2026-12-08 10:35:28] ==================================
+[2026-12-08 10:35:28] Rotary Visual Inspection Started
+[2026-12-08 10:35:28] Version 1.0
+[2026-12-08 10:35:28] ==================================
+[2026-12-08 10:35:28] System Initialization
+[2026-12-08 10:35:28] Settings Loaded
+[2026-12-08 10:35:31] Main Window Opened
+[2026-12-08 10:35:34] STATE -> CAMERA_READY
+[2026-12-08 10:35:54] STATE -> CAMERA_READY
+[2026-12-08 10:43:46] STATE -> CAMERA_READY
+[2026-12-08 10:44:42] STATE -> IDLE
+[2026-12-08 10:46:07] ==================================
+[2026-12-08 10:46:07] Rotary Visual Inspection Started
+[2026-12-08 10:46:07] Version 1.0
+[2026-12-08 10:46:07] ==================================
+[2026-12-08 10:46:07] System Initialization
+[2026-12-08 10:46:07] Settings Loaded
+[2026-12-08 10:46:10] Main Window Opened
+[2026-12-08 10:46:13] STATE -> CAMERA_READY
+[2026-12-08 10:46:24] STATE -> CAMERA_READY
+[2026-12-08 10:46:47] STATE -> CAMERA_READY
+[2026-12-08 10:50:02] STATE -> CAMERA_READY
+[2026-12-08 10:50:32] STATE -> CAMERA_READY
+[2026-12-08 10:50:45] STATE -> CAMERA_READY
+[2026-12-08 10:51:07] STATE -> CAMERA_READY
+[2026-12-08 10:51:18] STATE -> CAMERA_READY
+[2026-12-08 10:51:34] STATE -> CAMERA_READY
+[2026-12-08 10:52:05] STATE -> IDLE
+[2026-12-08 10:52:24] ==================================
+[2026-12-08 10:52:24] Rotary Visual Inspection Started
+[2026-12-08 10:52:24] Version 1.0
+[2026-12-08 10:52:24] ==================================
+[2026-12-08 10:52:24] System Initialization
+[2026-12-08 10:52:24] Settings Loaded
+[2026-12-08 10:52:26] Main Window Opened
+[2026-12-08 10:52:30] STATE -> CAMERA_READY
+[2026-12-08 10:52:42] STATE -> CAMERA_READY
+[2026-12-08 10:54:50] STATE -> IDLE
+[2026-12-08 11:13:10] ==================================
+[2026-12-08 11:13:10] Rotary Visual Inspection Started
+[2026-12-08 11:13:10] Version 1.0
+[2026-12-08 11:13:10] ==================================
+[2026-12-08 11:13:10] System Initialization
+[2026-12-08 11:13:10] Settings Loaded
+[2026-12-08 11:13:12] Main Window Opened
+[2026-12-08 11:13:15] STATE -> CAMERA_READY
+[2026-12-08 11:13:30] APPLICATION ERROR
+[2026-12-08 11:13:30] Traceback (most recent call last):
+  File "c:\Users\zbvvhm\OneDrive - onsemi\Desktop\VisualInspectionApp\main_window.py", line 112, in change_camera_port
+    self.camera.stop()
+    ~~~~~~~~~~~~~~~~^^
+  File "c:\Users\zbvvhm\OneDrive - onsemi\Desktop\VisualInspectionApp\camera\camera_manager.py", line 150, in stop
+    self.cap.release()
+    ~~~~~~~~~~~~~~~~^^
+cv2.error: Unknown C++ exception from OpenCV code
+
+[2026-12-08 11:13:31] STATE -> OFFLINE
+[2026-12-08 11:14:16] STATE -> CAMERA_READY
+[2026-12-08 11:14:35] APPLICATION ERROR
+[2026-12-08 11:14:35] Traceback (most recent call last):
+  File "c:\Users\zbvvhm\OneDrive - onsemi\Desktop\VisualInspectionApp\camera\camera_manager.py", line 192, in run
+    ret, frame = self.cap.read()
+                 ~~~~~~~~~~~~~^^
+cv2.error: Unknown C++ exception from OpenCV code
+
+[2026-12-08 11:16:32] ==================================
+[2026-12-08 11:16:32] Rotary Visual Inspection Started
+[2026-12-08 11:16:32] Version 1.0
+[2026-12-08 11:16:32] ==================================
+[2026-12-08 11:16:32] System Initialization
+[2026-12-08 11:16:32] Settings Loaded
+[2026-12-08 11:16:35] Main Window Opened
+[2026-12-08 11:16:37] STATE -> CAMERA_READY
+[2026-12-08 11:20:11] STATE -> IDLE
+[2026-12-08 11:32:13] ==================================
+[2026-12-08 11:32:13] Rotary Visual Inspection Started
+[2026-12-08 11:32:13] Version 1.0
+[2026-12-08 11:32:13] ==================================
+[2026-12-08 11:32:13] System Initialization
+[2026-12-08 11:32:13] Settings Loaded
+[2026-12-08 11:32:15] Main Window Opened
+[2026-12-08 11:32:17] STATE -> CAMERA_READY
+[2026-12-08 11:34:00] STATE -> OFFLINE
+[2026-12-08 11:34:09] STATE -> OFFLINE
+[2026-12-08 11:34:28] STATE -> OFFLINE
+[2026-12-08 11:34:40] STATE -> CAMERA_READY
+[2026-12-08 11:34:56] STATE -> CAMERA_READY
+[2026-12-08 11:34:57] APPLICATION ERROR
+[2026-12-08 11:34:57] Traceback (most recent call last):
+  File "c:\Users\zbvvhm\OneDrive - onsemi\Desktop\VisualInspectionApp\camera\camera_manager.py", line 191, in run
+    ret, frame = self.cap.read()
+                 ^^^^^^^^^^^^^
+AttributeError: 'NoneType' object has no attribute 'read'
+
+[2026-12-08 11:34:58] STATE -> CAMERA_READY
+[2026-12-08 12:09:20] ==================================
+[2026-12-08 12:09:20] Rotary Visual Inspection Started
+[2026-12-08 12:09:20] Version 1.0
+[2026-12-08 12:09:20] ==================================
+[2026-12-08 12:09:20] System Initialization
+[2026-12-08 12:09:20] Settings Loaded
+[2026-12-08 12:09:26] Main Window Opened
+[2026-12-08 12:09:29] STATE -> CAMERA_READY
+[2026-12-08 12:09:50] STATE -> CAMERA_READY
+[2026-12-08 12:10:02] STATE -> CAMERA_READY
+[2026-12-08 12:13:39] STATE -> IDLE
+[2026-12-08 12:26:27] ==================================
+[2026-12-08 12:26:27] Rotary Visual Inspection Started
+[2026-12-08 12:26:27] Version 1.0
+[2026-12-08 12:26:27] ==================================
+[2026-12-08 12:26:27] System Initialization
+[2026-12-08 12:26:27] Settings Loaded
+[2026-12-08 12:26:30] Main Window Opened
+[2026-12-08 12:26:32] STATE -> CAMERA_READY
+[2026-12-08 12:37:29] STATE -> READY
+[2026-12-08 12:38:21] STATE -> INSPECTING
+[2026-12-08 12:38:24] STATE -> FAIL
+[2026-12-08 12:38:24] Result=FAIL Confidence=0.00% CycleTime=2.555s
+[2026-12-08 12:38:24] STATE -> READY
+[2026-12-08 12:38:24] MANUAL INSPECTION
+[2026-12-08 12:38:24] STATE -> INSPECTING
+[2026-12-08 12:38:24] STATE -> FAIL
+[2026-12-08 12:38:24] Result=FAIL Confidence=0.00% CycleTime=0.015s
+[2026-12-08 12:38:24] STATE -> READY
+[2026-12-08 12:38:35] STATE -> INSPECTING
+[2026-12-08 12:38:35] STATE -> FAIL
+[2026-12-08 12:38:35] Result=FAIL Confidence=0.00% CycleTime=0.014s
+[2026-12-08 12:38:35] STATE -> READY
+[2026-12-08 12:38:35] MANUAL INSPECTION
+[2026-12-08 12:38:35] STATE -> INSPECTING
+[2026-12-08 12:38:35] STATE -> FAIL
+[2026-12-08 12:38:35] Result=FAIL Confidence=0.00% CycleTime=0.012s
+[2026-12-08 12:38:35] STATE -> READY
+[2026-12-08 12:38:40] STATE -> IDLE
+[2026-12-08 12:38:44] STATE -> IDLE
+[2026-12-08 12:38:50] STATE -> READY
+[2026-12-08 12:39:04] STATE -> IDLE
+[2026-12-08 12:39:23] STATE -> IDLE
+[2026-12-08 12:39:30] STATE -> READY
+[2026-12-08 12:39:32] STATE -> INSPECTING
+[2026-12-08 12:39:32] STATE -> FAIL
+[2026-12-08 12:39:32] Result=FAIL Confidence=0.00% CycleTime=0.140s
+[2026-12-08 12:39:32] STATE -> READY
+[2026-12-08 12:39:32] MANUAL INSPECTION
+[2026-12-08 12:39:32] STATE -> INSPECTING
+[2026-12-08 12:39:32] STATE -> FAIL
+[2026-12-08 12:39:32] Result=FAIL Confidence=0.00% CycleTime=0.158s
+[2026-12-08 12:39:32] STATE -> READY
+[2026-12-08 12:39:36] STATE -> INSPECTING
+[2026-12-08 12:39:36] STATE -> FAIL
+[2026-12-08 12:39:36] Result=FAIL Confidence=0.00% CycleTime=0.189s
+[2026-12-08 12:39:36] STATE -> READY
+[2026-12-08 12:39:36] MANUAL INSPECTION
+[2026-12-08 12:39:36] STATE -> INSPECTING
+[2026-12-08 12:39:36] STATE -> FAIL
+[2026-12-08 12:39:36] Result=FAIL Confidence=0.00% CycleTime=0.200s
+[2026-12-08 12:39:36] STATE -> READY
+[2026-12-08 15:20:45] ==================================
+[2026-12-08 15:20:45] Rotary Visual Inspection Started
+[2026-12-08 15:20:45] Version 1.0
+[2026-12-08 15:20:45] ==================================
+[2026-12-08 15:20:45] System Initialization
+[2026-12-08 15:20:45] Settings Loaded
+[2026-12-08 15:20:48] Main Window Opened
+[2026-12-08 15:20:49] STATE -> OFFLINE
+[2026-12-08 15:20:52] STATE -> IDLE
+[2026-12-08 15:30:26] STATE -> IDLE
+[2026-12-08 15:52:43] ==================================
+[2026-12-08 15:52:43] Rotary Visual Inspection Started
+[2026-12-08 15:52:43] Version 1.0
+[2026-12-08 15:52:43] ==================================
+[2026-12-08 15:52:43] System Initialization
+[2026-12-08 15:52:43] Settings Loaded
+[2026-12-08 15:52:47] Main Window Opened
+[2026-12-08 15:52:49] STATE -> CAMERA_READY
+[2026-12-08 15:53:14] STATE -> IDLE
+[2026-12-08 15:55:04] ==================================
+[2026-12-08 15:55:04] Rotary Visual Inspection Started
+[2026-12-08 15:55:04] Version 1.0
+[2026-12-08 15:55:04] ==================================
+[2026-12-08 15:55:04] System Initialization
+[2026-12-08 15:55:04] Settings Loaded
+[2026-12-08 15:55:07] Main Window Opened
+[2026-12-08 15:55:10] STATE -> CAMERA_READY
+[2026-12-08 15:55:15] STATE -> IDLE
+[2026-12-08 15:55:20] STATE -> READY
+[2026-12-08 15:55:22] STATE -> IDLE
+[2026-12-08 15:55:31] STATE -> READY
+[2026-12-08 15:55:34] STATE -> INSPECTING
+[2026-12-08 15:55:34] STATE -> FAIL
+[2026-12-08 15:55:34] Result=FAIL Confidence=0.00% CycleTime=0.831s
+[2026-12-08 15:55:34] STATE -> READY
+[2026-12-08 15:55:34] MANUAL INSPECTION
+[2026-12-08 15:55:34] STATE -> INSPECTING
+[2026-12-08 15:55:35] STATE -> FAIL
+[2026-12-08 15:55:35] Result=FAIL Confidence=0.00% CycleTime=0.168s
+[2026-12-08 15:55:35] STATE -> READY
+[2026-12-08 15:55:44] STATE -> INSPECTING
+[2026-12-08 15:55:45] STATE -> FAIL
+[2026-12-08 15:55:45] Result=FAIL Confidence=0.00% CycleTime=0.285s
+[2026-12-08 15:55:45] STATE -> READY
+[2026-12-08 15:55:45] MANUAL INSPECTION
+[2026-12-08 15:55:45] STATE -> INSPECTING
+[2026-12-08 15:55:45] STATE -> FAIL
+[2026-12-08 15:55:45] Result=FAIL Confidence=0.00% CycleTime=0.162s
+[2026-12-08 15:55:45] STATE -> READY
+[2026-12-08 15:55:50] STATE -> INSPECTING
+[2026-12-08 15:55:50] STATE -> FAIL
+[2026-12-08 15:55:50] Result=FAIL Confidence=0.00% CycleTime=0.234s
+[2026-12-08 15:55:50] STATE -> READY
+[2026-12-08 15:55:50] MANUAL INSPECTION
+[2026-12-08 15:55:50] STATE -> INSPECTING
+[2026-12-08 15:55:51] STATE -> FAIL
+[2026-12-08 15:55:51] Result=FAIL Confidence=0.00% CycleTime=0.156s
+[2026-12-08 15:55:51] STATE -> READY
+[2026-12-08 15:59:54] APPLICATION ERROR
+[2026-12-08 15:59:54] Traceback (most recent call last):
+  File "c:\Users\zbvvhm\OneDrive - onsemi\Desktop\VisualInspectionApp\ui\master_image_page.py", line 383, in delete_recipe
+    recipe_manager.delete_recipe(
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~^
+        self.current_recipe
+        ^^^^^^^^^^^^^^^^^^^
+    )
+    ^
+  File "c:\Users\zbvvhm\OneDrive - onsemi\Desktop\VisualInspectionApp\recipe_manager.py", line 164, in delete_recipe
+    shutil.rmtree(recipe_path)
+    ~~~~~~~~~~~~~^^^^^^^^^^^^^
+  File "C:\Program Files\Python314\Lib\shutil.py", line 852, in rmtree
+    _rmtree_impl(path, dir_fd, onexc)
+    ~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Program Files\Python314\Lib\shutil.py", line 697, in _rmtree_unsafe
+    onexc(os.rmdir, fullname, err)
+    ~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Program Files\Python314\Lib\shutil.py", line 693, in _rmtree_unsafe
+    os.rmdir(fullname)
+    ~~~~~~~~^^^^^^^^^^
+PermissionError: [WinError 5] Access is denied: 'recipes\\Sample 1\\fail'
+
+[2026-12-08 16:02:44] STATE -> READY
+[2026-12-08 16:02:46] STATE -> INSPECTING
+[2026-12-08 16:02:46] STATE -> NO_PART
+[2026-12-08 16:02:46] Result=NO_PART Confidence=0.00% CycleTime=0.004s
+[2026-12-08 16:02:46] STATE -> READY
+[2026-12-08 16:02:46] MANUAL INSPECTION
+[2026-12-08 16:02:46] STATE -> INSPECTING
+[2026-12-08 16:02:46] STATE -> NO_PART
+[2026-12-08 16:02:46] Result=NO_PART Confidence=0.00% CycleTime=0.002s
+[2026-12-08 16:02:46] STATE -> READY
+[2026-12-08 16:03:05] STATE -> INSPECTING
+[2026-12-08 16:03:05] STATE -> NO_PART
+[2026-12-08 16:03:05] Result=NO_PART Confidence=0.00% CycleTime=0.003s
+[2026-12-08 16:03:05] STATE -> READY
+[2026-12-08 16:03:05] MANUAL INSPECTION
+[2026-12-08 16:03:05] STATE -> INSPECTING
+[2026-12-08 16:03:05] STATE -> NO_PART
+[2026-12-08 16:03:05] Result=NO_PART Confidence=0.00% CycleTime=0.003s
+[2026-12-08 16:03:05] STATE -> READY
+[2026-12-08 16:03:08] STATE -> INSPECTING
+[2026-12-08 16:03:08] STATE -> NO_PART
+[2026-12-08 16:03:08] Result=NO_PART Confidence=0.00% CycleTime=0.004s
+[2026-12-08 16:03:08] STATE -> READY
+[2026-12-08 16:03:08] MANUAL INSPECTION
+[2026-12-08 16:03:08] STATE -> INSPECTING
+[2026-12-08 16:03:08] STATE -> NO_PART
+[2026-12-08 16:03:08] Result=NO_PART Confidence=0.00% CycleTime=0.002s
+[2026-12-08 16:03:08] STATE -> READY
+[2026-12-08 16:03:10] STATE -> INSPECTING
+[2026-12-08 16:03:10] STATE -> NO_PART
+[2026-12-08 16:03:10] Result=NO_PART Confidence=0.00% CycleTime=0.003s
+[2026-12-08 16:03:10] STATE -> READY
+[2026-12-08 16:03:10] MANUAL INSPECTION
+[2026-12-08 16:03:10] STATE -> INSPECTING
+[2026-12-08 16:03:10] STATE -> NO_PART
+[2026-12-08 16:03:10] Result=NO_PART Confidence=0.00% CycleTime=0.001s
+[2026-12-08 16:03:10] STATE -> READY
+[2026-12-08 16:03:13] STATE -> INSPECTING
+[2026-12-08 16:03:13] STATE -> NO_PART
+[2026-12-08 16:03:14] Result=NO_PART Confidence=0.00% CycleTime=0.003s
+[2026-12-08 16:03:14] STATE -> READY
+[2026-12-08 16:03:14] MANUAL INSPECTION
+[2026-12-08 16:03:14] STATE -> INSPECTING
+[2026-12-08 16:03:14] STATE -> NO_PART
+[2026-12-08 16:03:14] Result=NO_PART Confidence=0.00% CycleTime=0.002s
+[2026-12-08 16:03:14] STATE -> READY
+[2026-12-08 16:03:17] STATE -> INSPECTING
+[2026-12-08 16:03:17] STATE -> NO_PART
+[2026-12-08 16:03:17] Result=NO_PART Confidence=0.00% CycleTime=0.003s
+[2026-12-08 16:03:17] STATE -> READY
+[2026-12-08 16:03:17] MANUAL INSPECTION
+[2026-12-08 16:03:17] STATE -> INSPECTING
+[2026-12-08 16:03:17] STATE -> NO_PART
+[2026-12-08 16:03:17] Result=NO_PART Confidence=0.00% CycleTime=0.002s
+[2026-12-08 16:03:17] STATE -> READY
+[2026-12-08 16:03:18] STATE -> INSPECTING
+[2026-12-08 16:03:18] STATE -> NO_PART
+[2026-12-08 16:03:18] Result=NO_PART Confidence=0.00% CycleTime=0.004s
+[2026-12-08 16:03:18] STATE -> READY
+[2026-12-08 16:03:18] MANUAL INSPECTION
+[2026-12-08 16:03:18] STATE -> INSPECTING
+[2026-12-08 16:03:18] STATE -> NO_PART
+[2026-12-08 16:03:18] Result=NO_PART Confidence=0.00% CycleTime=0.002s
+[2026-12-08 16:03:18] STATE -> READY
+[2026-12-08 16:03:21] STATE -> IDLE
+[2026-12-08 16:03:22] STATISTICS RESET
+[2026-12-08 16:05:43] APPLICATION ERROR
+[2026-12-08 16:05:43] Traceback (most recent call last):
+  File "c:\Users\zbvvhm\OneDrive - onsemi\Desktop\VisualInspectionApp\ui\master_image_page.py", line 383, in delete_recipe
+    recipe_manager.delete_recipe(
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~^
+        self.current_recipe
+        ^^^^^^^^^^^^^^^^^^^
+    )
+    ^
+  File "c:\Users\zbvvhm\OneDrive - onsemi\Desktop\VisualInspectionApp\recipe_manager.py", line 164, in delete_recipe
+    shutil.rmtree(recipe_path)
+    ~~~~~~~~~~~~~^^^^^^^^^^^^^
+  File "C:\Program Files\Python314\Lib\shutil.py", line 852, in rmtree
+    _rmtree_impl(path, dir_fd, onexc)
+    ~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Program Files\Python314\Lib\shutil.py", line 697, in _rmtree_unsafe
+    onexc(os.rmdir, fullname, err)
+    ~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Program Files\Python314\Lib\shutil.py", line 693, in _rmtree_unsafe
+    os.rmdir(fullname)
+    ~~~~~~~~^^^^^^^^^^
+PermissionError: [WinError 5] Access is denied: 'recipes\\Sample 1\\fail'
+
+[2026-12-08 17:14:21] MANUAL INSPECTION
+[2026-12-08 17:20:32] STATE -> IDLE
+[2026-12-08 17:20:38] ==================================
+[2026-12-08 17:20:38] Rotary Visual Inspection Started
+[2026-12-08 17:20:38] Version 1.0
+[2026-12-08 17:20:38] ==================================
+[2026-12-08 17:20:38] System Initialization
+[2026-12-08 17:20:38] Settings Loaded
+[2026-12-08 17:20:41] Main Window Opened
+[2026-12-08 17:20:45] STATE -> CAMERA_READY
+[2026-12-08 17:24:01] STATE -> READY
+[2026-12-08 17:24:06] MANUAL INSPECTION
+[2026-12-08 17:24:06] STATE -> INSPECTING
+[2026-12-08 17:24:10] STATE -> FAIL
+[2026-12-08 17:24:10] Result=FAIL Confidence=9.33% CycleTime=3.242s
+[2026-12-08 17:24:10] STATE -> READY
+[2026-12-08 17:24:19] MANUAL INSPECTION
+[2026-12-08 17:24:19] STATE -> INSPECTING
+[2026-12-08 17:24:23] STATE -> FAIL
+[2026-12-08 17:24:23] Result=FAIL Confidence=7.38% CycleTime=3.621s
+[2026-12-08 17:24:23] STATE -> READY
+[2026-12-08 17:24:54] MANUAL INSPECTION
+[2026-12-08 17:24:54] STATE -> INSPECTING
+[2026-12-08 17:24:54] STATE -> FAIL
+[2026-12-08 17:24:54] Result=FAIL Confidence=17.28% CycleTime=0.009s
+[2026-12-08 17:24:54] STATE -> READY
+[2026-12-08 17:25:22] MANUAL INSPECTION
+[2026-12-08 17:25:22] STATE -> INSPECTING
+[2026-12-08 17:25:22] STATE -> FAIL
+[2026-12-08 17:25:22] Result=FAIL Confidence=25.49% CycleTime=0.073s
+[2026-12-08 17:25:22] STATE -> READY
+[2026-12-08 17:25:24] MANUAL INSPECTION
+[2026-12-08 17:25:24] STATE -> INSPECTING
+[2026-12-08 17:25:24] STATE -> FAIL
+[2026-12-08 17:25:24] Result=FAIL Confidence=25.00% CycleTime=0.073s
+[2026-12-08 17:25:24] STATE -> READY
+[2026-12-08 17:25:27] STATISTICS RESET
+[2026-12-08 17:25:43] MANUAL INSPECTION
+[2026-12-08 17:25:43] STATE -> INSPECTING
+[2026-12-08 17:25:43] STATE -> FAIL
+[2026-12-08 17:25:43] Result=FAIL Confidence=35.00% CycleTime=0.210s
+[2026-12-08 17:25:43] STATE -> READY
+[2026-12-08 17:25:44] MANUAL INSPECTION
+[2026-12-08 17:25:44] STATE -> INSPECTING
+[2026-12-08 17:25:45] STATE -> FAIL
+[2026-12-08 17:25:45] Result=FAIL Confidence=26.25% CycleTime=0.207s
+[2026-12-08 17:25:45] STATE -> READY
+[2026-12-08 17:25:46] MANUAL INSPECTION
+[2026-12-08 17:25:46] STATE -> INSPECTING
+[2026-12-08 17:25:46] STATE -> FAIL
+[2026-12-08 17:25:46] Result=FAIL Confidence=28.00% CycleTime=0.210s
+[2026-12-08 17:25:46] STATE -> READY
+[2026-12-08 17:25:46] MANUAL INSPECTION
+[2026-12-08 17:25:46] STATE -> INSPECTING
+[2026-12-08 17:25:47] STATE -> FAIL
+[2026-12-08 17:25:47] Result=FAIL Confidence=30.00% CycleTime=0.208s
+[2026-12-08 17:25:47] STATE -> READY
+[2026-12-08 17:25:47] MANUAL INSPECTION
+[2026-12-08 17:25:47] STATE -> INSPECTING
+[2026-12-08 17:25:48] STATE -> FAIL
+[2026-12-08 17:25:48] Result=FAIL Confidence=27.18% CycleTime=0.215s
+[2026-12-08 17:25:48] STATE -> READY
+[2026-12-08 17:25:48] MANUAL INSPECTION
+[2026-12-08 17:25:48] STATE -> INSPECTING
+[2026-12-08 17:25:48] STATE -> FAIL
+[2026-12-08 17:25:48] Result=FAIL Confidence=28.92% CycleTime=0.205s
+[2026-12-08 17:25:48] STATE -> READY
+[2026-12-08 17:25:49] MANUAL INSPECTION
+[2026-12-08 17:25:49] STATE -> INSPECTING
+[2026-12-08 17:25:49] STATE -> FAIL
+[2026-12-08 17:25:49] Result=FAIL Confidence=30.19% CycleTime=0.209s
+[2026-12-08 17:25:49] STATE -> READY
+[2026-12-08 17:25:50] STATISTICS RESET
+[2026-12-08 17:26:31] APPLICATION ERROR
+[2026-12-08 17:26:31] Traceback (most recent call last):
+  File "c:\Users\zbvvhm\OneDrive - onsemi\Desktop\VisualInspectionApp\ui\master_image_page.py", line 383, in delete_recipe
+    recipe_manager.delete_recipe(
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~^
+        self.current_recipe
+        ^^^^^^^^^^^^^^^^^^^
+    )
+    ^
+  File "c:\Users\zbvvhm\OneDrive - onsemi\Desktop\VisualInspectionApp\recipe_manager.py", line 164, in delete_recipe
+    shutil.rmtree(recipe_path)
+    ~~~~~~~~~~~~~^^^^^^^^^^^^^
+  File "C:\Program Files\Python314\Lib\shutil.py", line 852, in rmtree
+    _rmtree_impl(path, dir_fd, onexc)
+    ~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Program Files\Python314\Lib\shutil.py", line 697, in _rmtree_unsafe
+    onexc(os.rmdir, fullname, err)
+    ~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Program Files\Python314\Lib\shutil.py", line 693, in _rmtree_unsafe
+    os.rmdir(fullname)
+    ~~~~~~~~^^^^^^^^^^
+PermissionError: [WinError 5] Access is denied: 'recipes\\Sample 1\\fail'
+
+[2026-12-08 17:39:31] MANUAL INSPECTION
+[2026-12-08 17:39:31] STATE -> INSPECTING
+[2026-12-08 17:39:32] STATE -> PASS
+[2026-12-08 17:39:32] Result=PASS Confidence=61.10% CycleTime=0.093s
+[2026-12-08 17:39:32] STATE -> READY
+[2026-12-08 17:39:43] MANUAL INSPECTION
+[2026-12-08 17:39:43] STATE -> INSPECTING
+[2026-12-08 17:39:43] STATE -> FAIL
+[2026-12-08 17:39:43] Result=FAIL Confidence=40.24% CycleTime=0.092s
+[2026-12-08 17:39:43] STATE -> READY
+[2026-12-08 17:39:48] MANUAL INSPECTION
+[2026-12-08 17:39:48] STATE -> INSPECTING
+[2026-12-08 17:39:48] STATE -> FAIL
+[2026-12-08 17:39:48] Result=FAIL Confidence=33.74% CycleTime=0.088s
+[2026-12-08 17:39:48] STATE -> READY
+[2026-12-08 17:39:51] MANUAL INSPECTION
+[2026-12-08 17:39:51] STATE -> INSPECTING
+[2026-12-08 17:39:51] STATE -> FAIL
+[2026-12-08 17:39:51] Result=FAIL Confidence=34.19% CycleTime=0.163s
+[2026-12-08 17:39:51] STATE -> READY
+[2026-12-08 17:39:52] MANUAL INSPECTION
+[2026-12-08 17:39:52] STATE -> INSPECTING
+[2026-12-08 17:39:52] STATE -> FAIL
+[2026-12-08 17:39:52] Result=FAIL Confidence=35.02% CycleTime=0.170s
+[2026-12-08 17:39:52] STATE -> READY
+[2026-12-08 17:39:54] MANUAL INSPECTION
+[2026-12-08 17:39:54] STATE -> INSPECTING
+[2026-12-08 17:39:55] STATE -> FAIL
+[2026-12-08 17:39:55] Result=FAIL Confidence=29.40% CycleTime=0.135s
+[2026-12-08 17:39:55] STATE -> READY
+[2026-12-08 17:39:56] MANUAL INSPECTION
+[2026-12-08 17:39:56] STATE -> INSPECTING
+[2026-12-08 17:39:56] STATE -> FAIL
+[2026-12-08 17:39:56] Result=FAIL Confidence=29.02% CycleTime=0.106s
+[2026-12-08 17:39:56] STATE -> READY
+[2026-12-08 17:40:06] MANUAL INSPECTION
+[2026-12-08 17:40:06] STATE -> INSPECTING
+[2026-12-08 17:40:06] STATE -> FAIL
+[2026-12-08 17:40:06] Result=FAIL Confidence=55.50% CycleTime=0.121s
+[2026-12-08 17:40:06] STATE -> READY
+[2026-12-08 17:40:15] MANUAL INSPECTION
+[2026-12-08 17:40:15] STATE -> INSPECTING
+[2026-12-08 17:40:15] STATE -> FAIL
+[2026-12-08 17:40:15] Result=FAIL Confidence=28.79% CycleTime=0.106s
+[2026-12-08 17:40:15] STATE -> READY
+[2026-12-08 17:40:28] MANUAL INSPECTION
+[2026-12-08 17:40:28] STATE -> INSPECTING
+[2026-12-08 17:40:28] STATE -> FAIL
+[2026-12-08 17:40:28] Result=FAIL Confidence=48.40% CycleTime=0.291s
+[2026-12-08 17:40:28] STATE -> READY
+[2026-12-08 17:40:36] MANUAL INSPECTION
+[2026-12-08 17:40:36] STATE -> INSPECTING
+[2026-12-08 17:40:37] STATE -> FAIL
+[2026-12-08 17:40:37] Result=FAIL Confidence=33.88% CycleTime=0.296s
+[2026-12-08 17:40:37] STATE -> READY
+[2026-12-08 17:40:38] MANUAL INSPECTION
+[2026-12-08 17:40:38] STATE -> INSPECTING
+[2026-12-08 17:40:38] STATE -> FAIL
+[2026-12-08 17:40:38] Result=FAIL Confidence=33.76% CycleTime=0.284s
+[2026-12-08 17:40:38] STATE -> READY
+[2026-12-08 17:40:40] STATISTICS RESET
+[2026-12-08 17:42:23] STATE -> IDLE
+[2026-12-08 17:43:04] ==================================
+[2026-12-08 17:43:04] Rotary Visual Inspection Started
+[2026-12-08 17:43:04] Version 1.0
+[2026-12-08 17:43:04] ==================================
+[2026-12-08 17:43:04] System Initialization
+[2026-12-08 17:43:04] Settings Loaded
+[2026-12-08 17:43:07] Main Window Opened
+[2026-12-08 17:43:10] STATE -> CAMERA_READY
+[2026-12-08 17:46:18] STATE -> CAMERA_READY
+[2026-12-08 17:46:33] STATE -> CAMERA_READY
+[2026-12-08 17:47:15] STATE -> IDLE
+[2026-12-08 17:47:24] STATE -> READY
+[2026-12-08 17:47:26] STATE -> IDLE
+[2026-12-08 17:47:34] STATE -> READY
+[2026-12-08 17:50:18] STATE -> CAMERA_READY
+[2026-12-08 17:50:28] STATE -> OFFLINE
+[2026-12-08 17:50:52] STATE -> IDLE
+[2026-12-08 17:51:09] ==================================
+[2026-12-08 17:51:09] Rotary Visual Inspection Started
+[2026-12-08 17:51:09] Version 1.0
+[2026-12-08 17:51:09] ==================================
+[2026-12-08 17:51:09] System Initialization
+[2026-12-08 17:51:09] Settings Loaded
+[2026-12-08 17:51:14] Main Window Opened
+[2026-12-08 17:51:15] STATE -> OFFLINE
+[2026-12-08 17:52:43] STATE -> IDLE
+[2026-12-08 17:54:27] ==================================
+[2026-12-08 17:54:27] Rotary Visual Inspection Started
+[2026-12-08 17:54:27] Version 1.0
+[2026-12-08 17:54:27] ==================================
+[2026-12-08 17:54:27] System Initialization
+[2026-12-08 17:54:27] Settings Loaded
+[2026-12-08 17:54:31] Main Window Opened
+[2026-12-08 17:54:34] STATE -> CAMERA_READY
+[2026-12-08 18:00:24] STATE -> READY
+[2026-12-08 18:00:26] MANUAL INSPECTION
+[2026-12-08 18:00:26] STATE -> INSPECTING
+[2026-12-08 18:00:26] STATE -> FAIL
+[2026-12-08 18:00:26] Result=FAIL Confidence=10.10% CycleTime=0.454s
+[2026-12-08 18:00:26] STATE -> READY
+[2026-12-08 18:41:00] MANUAL INSPECTION
+[2026-12-08 18:41:00] STATE -> INSPECTING
+[2026-12-08 18:41:01] STATE -> FAIL
+[2026-12-08 18:41:01] Result=FAIL Confidence=6.90% CycleTime=0.835s
+[2026-12-08 18:41:01] STATE -> READY
+[2026-12-08 18:41:10] MANUAL INSPECTION
+[2026-12-08 18:41:10] STATE -> INSPECTING
+[2026-12-08 18:41:11] STATE -> FAIL
+[2026-12-08 18:41:11] Result=FAIL Confidence=7.75% CycleTime=0.456s
+[2026-12-08 18:41:11] STATE -> READY
+[2026-12-08 18:41:11] MANUAL INSPECTION
+[2026-12-08 18:41:11] STATE -> INSPECTING
+[2026-12-08 18:41:11] STATE -> FAIL
+[2026-12-08 18:41:11] Result=FAIL Confidence=7.60% CycleTime=0.573s
+[2026-12-08 18:41:11] STATE -> READY
+[2026-12-08 21:37:10] ==================================
+[2026-12-08 21:37:10] Rotary Visual Inspection Started
+[2026-12-08 21:37:10] Version 1.0
+[2026-12-08 21:37:10] ==================================
+[2026-12-08 21:37:10] System Initialization
+[2026-12-08 21:37:10] Settings Loaded
+[2026-12-08 21:37:13] Main Window Opened
+[2026-12-08 21:37:15] STATE -> CAMERA_READY
+[2026-12-08 21:41:44] STATE -> READY
+[2026-12-08 21:41:46] MANUAL INSPECTION
+[2026-12-08 21:41:46] STATE -> INSPECTING
+[2026-12-08 21:41:49] STATE -> FAIL
+[2026-12-08 21:41:49] Result=FAIL Confidence=1.30% CycleTime=2.962s
+[2026-12-08 21:41:49] STATE -> READY
+[2026-12-08 21:42:29] MANUAL INSPECTION
+[2026-12-08 21:42:29] STATE -> INSPECTING
+[2026-12-08 21:42:33] STATE -> FAIL
+[2026-12-08 21:42:33] Result=FAIL Confidence=21.17% CycleTime=3.849s
+[2026-12-08 21:42:33] STATE -> READY
+[2026-12-08 21:42:45] MANUAL INSPECTION
+[2026-12-08 21:42:45] STATE -> INSPECTING
+[2026-12-08 21:42:48] STATE -> FAIL
+[2026-12-08 21:42:48] Result=FAIL Confidence=19.93% CycleTime=3.540s
+[2026-12-08 21:42:48] STATE -> READY
+[2026-12-08 21:42:51] STATISTICS RESET
+[2026-12-08 21:45:29] MANUAL INSPECTION
+[2026-12-08 21:45:29] STATE -> INSPECTING
+[2026-12-08 21:48:19] ==================================
+[2026-12-08 21:48:19] Rotary Visual Inspection Started
+[2026-12-08 21:48:19] Version 1.0
+[2026-12-08 21:48:19] ==================================
+[2026-12-08 21:48:19] System Initialization
+[2026-12-08 21:48:19] Settings Loaded
+[2026-12-08 21:48:22] Main Window Opened
+[2026-12-08 21:48:24] STATE -> CAMERA_READY
+[2026-12-08 21:49:47] STATE -> READY
+[2026-12-08 21:49:52] MANUAL INSPECTION
+[2026-12-08 21:49:52] STATE -> INSPECTING
+[2026-12-08 21:51:22] STATE -> FAIL
+[2026-12-08 21:51:22] Result=FAIL Confidence=18.45% CycleTime=89.743s
+[2026-12-08 21:51:22] STATE -> READY
+[2026-12-08 21:55:32] STATE -> IDLE
+[2026-12-08 21:56:48] ==================================
+[2026-12-08 21:56:48] Rotary Visual Inspection Started
+[2026-12-08 21:56:48] Version 1.0
+[2026-12-08 21:56:48] ==================================
+[2026-12-08 21:56:48] System Initialization
+[2026-12-08 21:56:48] Settings Loaded
+[2026-12-08 21:56:53] Main Window Opened
+[2026-12-08 21:56:56] STATE -> CAMERA_READY
+[2026-12-08 21:57:48] STATE -> IDLE
+[2026-12-08 22:02:21] ==================================
+[2026-12-08 22:02:21] Rotary Visual Inspection Started
+[2026-12-08 22:02:21] Version 1.0
+[2026-12-08 22:02:21] ==================================
+[2026-12-08 22:02:21] System Initialization
+[2026-12-08 22:02:21] Settings Loaded
+[2026-12-08 22:02:24] Main Window Opened
+[2026-12-08 22:02:27] STATE -> CAMERA_READY
+[2026-12-08 22:18:06] STATE -> READY
+[2026-12-08 22:18:06] MANUAL INSPECTION
+[2026-12-08 22:18:06] INSPECTION STARTED
+[2026-12-08 22:18:06] STATE -> INSPECTING
+[2026-12-08 22:19:16] STATE -> PASS
+[2026-12-08 22:19:16] Result=PASS Confidence=100.00% CycleTime=69.578s
+[2026-12-08 22:19:16] INSPECTION COMPLETE -> PASS (69.578s)
+[2026-12-08 22:19:16] STATE -> READY
+[2026-12-08 22:19:16] MANUAL INSPECTION
+[2026-12-08 22:19:16] INSPECTION STARTED
+[2026-12-08 22:19:16] STATE -> INSPECTING
+[2026-12-08 22:19:16] STATE -> NO_PART
+[2026-12-08 22:19:16] Result=NO_PART Confidence=0.00% CycleTime=0.002s
+[2026-12-08 22:19:16] INSPECTION COMPLETE -> NO_PART (0.002s)
+[2026-12-08 22:19:16] STATE -> READY
+[2026-12-08 22:19:16] MANUAL INSPECTION
+[2026-12-08 22:19:16] INSPECTION STARTED
+[2026-12-08 22:19:16] STATE -> INSPECTING
+[2026-12-08 22:35:10] STATE -> READY
+[2026-12-08 22:35:10] MANUAL INSPECTION
+[2026-12-08 22:35:10] INSPECTION STARTED
+[2026-12-08 22:35:10] STATE -> INSPECTING
+[2026-12-08 22:35:10] STATE -> NO_PART
+[2026-12-08 22:35:10] Result=NO_PART Confidence=0.00% CycleTime=0.001s
+[2026-12-08 22:35:10] INSPECTION COMPLETE -> NO_PART (0.001s)
+[2026-12-08 22:35:10] STATE -> READY
+[2026-12-08 22:35:10] MANUAL INSPECTION
+[2026-12-08 22:35:10] INSPECTION STARTED
+[2026-12-08 22:35:10] STATE -> INSPECTING
+[2026-12-08 22:35:10] STATE -> NO_PART
+[2026-12-08 22:35:10] Result=NO_PART Confidence=0.00% CycleTime=0.001s
+[2026-12-08 22:35:10] INSPECTION COMPLETE -> NO_PART (0.001s)
+[2026-12-08 22:35:10] STATE -> READY
+[2026-12-08 22:35:10] MANUAL INSPECTION
+[2026-12-08 22:35:10] INSPECTION STARTED
+[2026-12-08 22:35:10] STATE -> INSPECTING
+[2026-12-08 22:35:10] STATE -> NO_PART
+[2026-12-08 22:35:10] Result=NO_PART Confidence=0.00% CycleTime=0.000s
+[2026-12-08 22:35:10] INSPECTION COMPLETE -> NO_PART (0.000s)
+[2026-12-08 22:35:10] STATE -> READY
+[2026-12-08 22:35:10] MANUAL INSPECTION
+[2026-12-08 22:35:10] INSPECTION STARTED
+[2026-12-08 22:35:10] STATE -> INSPECTING
+[2026-12-08 22:35:10] STATE -> NO_PART
+[2026-12-08 22:35:10] Result=NO_PART Confidence=0.00% CycleTime=0.000s
+[2026-12-08 22:35:10] INSPECTION COMPLETE -> NO_PART (0.000s)
+[2026-12-08 22:35:10] STATE -> READY
+[2026-12-08 22:35:10] MANUAL INSPECTION
+[2026-12-08 22:35:10] INSPECTION STARTED
+[2026-12-08 22:35:10] STATE -> INSPECTING
+[2026-12-08 22:35:10] STATE -> NO_PART
+[2026-12-08 22:35:10] Result=NO_PART Confidence=0.00% CycleTime=0.000s
+[2026-12-08 22:35:10] INSPECTION COMPLETE -> NO_PART (0.000s)
+[2026-12-08 22:35:10] STATE -> READY
+[2026-12-08 22:35:10] MANUAL INSPECTION
+[2026-12-08 22:35:10] INSPECTION STARTED
+[2026-12-08 22:35:10] STATE -> INSPECTING
+[2026-12-08 22:35:10] STATE -> NO_PART
+[2026-12-08 22:35:10] Result=NO_PART Confidence=0.00% CycleTime=0.001s
+[2026-12-08 22:35:10] INSPECTION COMPLETE -> NO_PART (0.001s)
+[2026-12-08 22:35:10] STATE -> READY
+[2026-12-08 22:35:10] MANUAL INSPECTION
+[2026-12-08 22:35:10] INSPECTION STARTED
+[2026-12-08 22:35:10] STATE -> INSPECTING
+[2026-12-08 22:35:10] STATE -> NO_PART
+[2026-12-08 22:35:10] Result=NO_PART Confidence=0.00% CycleTime=0.001s
+[2026-12-08 22:35:10] INSPECTION COMPLETE -> NO_PART (0.001s)
+[2026-12-08 22:35:10] STATE -> READY
+[2026-12-08 22:35:10] MANUAL INSPECTION
+[2026-12-08 22:35:10] INSPECTION STARTED
+[2026-12-08 22:35:10] STATE -> INSPECTING
+[2026-12-08 22:35:10] STATE -> NO_PART
+[2026-12-08 22:35:10] Result=NO_PART Confidence=0.00% CycleTime=0.000s
+[2026-12-08 22:35:10] INSPECTION COMPLETE -> NO_PART (0.000s)
+[2026-12-08 22:35:10] STATE -> READY
+[2026-12-08 22:35:10] MANUAL INSPECTION
+[2026-12-08 22:35:10] INSPECTION STARTED
+[2026-12-08 22:35:10] STATE -> INSPECTING
+[2026-12-08 22:35:10] STATE -> NO_PART
+[2026-12-08 22:35:10] Result=NO_PART Confidence=0.00% CycleTime=0.000s
+[2026-12-08 22:35:10] INSPECTION COMPLETE -> NO_PART (0.000s)
+[2026-12-08 22:35:10] STATE -> READY
+[2026-12-08 22:35:10] MANUAL INSPECTION
+[2026-12-08 22:35:10] INSPECTION STARTED
+[2026-12-08 22:35:10] STATE -> INSPECTING
+[2026-12-08 22:35:10] STATE -> NO_PART
+[2026-12-08 22:35:10] Result=NO_PART Confidence=0.00% CycleTime=0.000s
+[2026-12-08 22:35:10] INSPECTION COMPLETE -> NO_PART (0.000s)
+[2026-12-08 22:35:10] STATE -> READY
+[2026-12-08 22:35:10] STATE -> IDLE
+[2026-12-08 22:36:32] STATE -> READY
+[2026-12-08 22:36:32] MANUAL INSPECTION
+[2026-12-08 22:36:32] INSPECTION STARTED
+[2026-12-08 22:36:32] STATE -> INSPECTING
+[2026-12-08 22:38:10] STATE -> PASS
+[2026-12-08 22:38:10] Result=PASS Confidence=100.00% CycleTime=97.979s
+[2026-12-08 22:38:10] INSPECTION COMPLETE -> PASS (97.979s)
+[2026-12-08 22:38:10] STATE -> READY
+[2026-12-08 22:38:10] MANUAL INSPECTION
+[2026-12-08 22:38:10] INSPECTION STARTED
+[2026-12-08 22:38:10] STATE -> INSPECTING
+[2026-12-08 22:38:10] STATE -> NO_PART
+[2026-12-08 22:38:10] Result=NO_PART Confidence=0.00% CycleTime=0.004s
+[2026-12-08 22:38:10] INSPECTION COMPLETE -> NO_PART (0.004s)
+[2026-12-08 22:38:10] STATE -> READY
+[2026-12-08 22:38:10] MANUAL INSPECTION
+[2026-12-08 22:38:10] INSPECTION STARTED
+[2026-12-08 22:38:10] STATE -> INSPECTING
+[2026-12-08 22:39:32] STATE -> FAIL
+[2026-12-08 22:39:32] Result=FAIL Confidence=100.00% CycleTime=82.609s
+[2026-12-08 22:39:32] INSPECTION COMPLETE -> FAIL (82.609s)
+[2026-12-08 22:39:32] STATE -> READY
+[2026-12-08 22:39:32] MANUAL INSPECTION
+[2026-12-08 22:39:32] INSPECTION STARTED
+[2026-12-08 22:39:32] STATE -> INSPECTING
+[2026-12-08 22:40:06] STATE -> READY
+[2026-12-08 22:40:06] MANUAL INSPECTION
+[2026-12-08 22:40:06] INSPECTION STARTED
+[2026-12-08 22:40:06] STATE -> INSPECTING
+[2026-12-08 22:40:06] STATE -> NO_PART
+[2026-12-08 22:40:06] Result=NO_PART Confidence=0.00% CycleTime=0.000s
+[2026-12-08 22:40:06] INSPECTION COMPLETE -> NO_PART (0.000s)
+[2026-12-08 22:40:06] STATE -> READY
+[2026-12-08 22:40:06] STATE -> IDLE
+[2026-12-08 22:41:06] STATE -> PASS
+[2026-12-08 22:41:06] Result=PASS Confidence=100.00% CycleTime=93.722s
+[2026-12-08 22:41:06] INSPECTION COMPLETE -> PASS (93.722s)
+[2026-12-08 22:41:06] STATE -> READY
+[2026-12-08 22:41:06] MANUAL INSPECTION
+[2026-12-08 22:41:06] INSPECTION STARTED
+[2026-12-08 22:41:06] STATE -> INSPECTING
+[2026-12-08 22:41:06] STATE -> NO_PART
+[2026-12-08 22:41:06] Result=NO_PART Confidence=0.00% CycleTime=0.003s
+[2026-12-08 22:41:06] INSPECTION COMPLETE -> NO_PART (0.003s)
+[2026-12-08 22:41:06] STATE -> READY
+[2026-12-08 22:41:06] MANUAL INSPECTION
+[2026-12-08 22:41:06] INSPECTION STARTED
+[2026-12-08 22:41:06] STATE -> INSPECTING
+[2026-12-08 22:41:35] STATE -> READY
+[2026-12-08 22:41:35] MANUAL INSPECTION
+[2026-12-08 22:41:35] INSPECTION STARTED
+[2026-12-08 22:41:35] STATE -> INSPECTING
+[2026-12-08 22:41:37] STATE -> FAIL
+[2026-12-08 22:41:37] Result=FAIL Confidence=1.38% CycleTime=2.513s
+[2026-12-08 22:41:37] INSPECTION COMPLETE -> FAIL (2.513s)
+[2026-12-08 22:41:37] STATE -> READY
+[2026-12-08 22:41:37] MANUAL INSPECTION
+[2026-12-08 22:41:37] INSPECTION STARTED
+[2026-12-08 22:41:37] STATE -> INSPECTING
+[2026-12-08 22:41:40] STATE -> FAIL
+[2026-12-08 22:41:40] Result=FAIL Confidence=5.62% CycleTime=2.694s
+[2026-12-08 22:41:40] INSPECTION COMPLETE -> FAIL (2.694s)
+[2026-12-08 22:41:40] STATE -> READY
+[2026-12-08 22:41:40] MANUAL INSPECTION
+[2026-12-08 22:41:40] INSPECTION STARTED
+[2026-12-08 22:41:40] STATE -> INSPECTING
+[2026-12-08 22:41:43] STATE -> FAIL
+[2026-12-08 22:41:43] Result=FAIL Confidence=6.85% CycleTime=2.564s
+[2026-12-08 22:41:43] INSPECTION COMPLETE -> FAIL (2.564s)
+[2026-12-08 22:41:43] STATE -> READY
+[2026-12-08 22:41:43] MANUAL INSPECTION
+[2026-12-08 22:41:43] INSPECTION STARTED
+[2026-12-08 22:41:43] STATE -> INSPECTING
+[2026-12-08 22:41:45] STATE -> FAIL
+[2026-12-08 22:41:45] Result=FAIL Confidence=19.67% CycleTime=2.228s
+[2026-12-08 22:41:45] INSPECTION COMPLETE -> FAIL (2.228s)
+[2026-12-08 22:41:45] STATE -> READY
+[2026-12-08 22:41:45] MANUAL INSPECTION
+[2026-12-08 22:41:45] INSPECTION STARTED
+[2026-12-08 22:41:45] STATE -> INSPECTING
+[2026-12-08 22:41:47] STATE -> FAIL
+[2026-12-08 22:41:47] Result=FAIL Confidence=8.53% CycleTime=2.334s
+[2026-12-08 22:41:47] INSPECTION COMPLETE -> FAIL (2.334s)
+[2026-12-08 22:41:47] STATE -> READY
+[2026-12-08 22:41:47] MANUAL INSPECTION
+[2026-12-08 22:41:47] INSPECTION STARTED
+[2026-12-08 22:41:47] STATE -> INSPECTING
+[2026-12-08 22:41:47] STATE -> NO_PART
+[2026-12-08 22:41:47] Result=NO_PART Confidence=0.00% CycleTime=0.002s
+[2026-12-08 22:41:47] INSPECTION COMPLETE -> NO_PART (0.002s)
+[2026-12-08 22:41:47] STATE -> READY
+[2026-12-08 22:41:47] MANUAL INSPECTION
+[2026-12-08 22:41:47] INSPECTION STARTED
+[2026-12-08 22:41:47] STATE -> INSPECTING
+[2026-12-08 22:41:50] STATE -> FAIL
+[2026-12-08 22:41:50] Result=FAIL Confidence=13.04% CycleTime=2.319s
+[2026-12-08 22:41:50] INSPECTION COMPLETE -> FAIL (2.319s)
+[2026-12-08 22:41:50] STATE -> READY
+[2026-12-08 22:41:50] MANUAL INSPECTION
+[2026-12-08 22:41:50] INSPECTION STARTED
+[2026-12-08 22:41:50] STATE -> INSPECTING
+[2026-12-08 22:41:52] STATE -> FAIL
+[2026-12-08 22:41:52] Result=FAIL Confidence=6.11% CycleTime=2.285s
+[2026-12-08 22:41:52] INSPECTION COMPLETE -> FAIL (2.285s)
+[2026-12-08 22:41:52] STATE -> READY
+[2026-12-08 22:41:52] MANUAL INSPECTION
+[2026-12-08 22:41:52] INSPECTION STARTED
+[2026-12-08 22:41:52] STATE -> INSPECTING
+[2026-12-08 22:41:54] STATE -> FAIL
+[2026-12-08 22:41:54] Result=FAIL Confidence=11.76% CycleTime=2.320s
+[2026-12-08 22:41:54] INSPECTION COMPLETE -> FAIL (2.320s)
+[2026-12-08 22:41:54] STATE -> READY
+[2026-12-08 22:41:54] MANUAL INSPECTION
+[2026-12-08 22:41:54] INSPECTION STARTED
+[2026-12-08 22:41:54] STATE -> INSPECTING
+[2026-12-08 22:41:57] STATE -> FAIL
+[2026-12-08 22:41:57] Result=FAIL Confidence=8.56% CycleTime=2.291s
+[2026-12-08 22:41:57] INSPECTION COMPLETE -> FAIL (2.291s)
+[2026-12-08 22:41:57] STATE -> READY
+[2026-12-08 22:41:57] STATE -> IDLE
+[2026-12-08 22:42:41] STATE -> FAIL
+[2026-12-08 22:42:41] Result=FAIL Confidence=100.00% CycleTime=94.318s
+[2026-12-08 22:42:41] INSPECTION COMPLETE -> FAIL (94.318s)
+[2026-12-08 22:42:41] STATE -> READY
+[2026-12-08 22:42:41] MANUAL INSPECTION
+[2026-12-08 22:42:41] INSPECTION STARTED
+[2026-12-08 22:42:41] STATE -> INSPECTING
+[2026-12-08 22:42:41] STATE -> NO_PART
+[2026-12-08 22:42:41] Result=NO_PART Confidence=0.00% CycleTime=0.002s
+[2026-12-08 22:42:41] INSPECTION COMPLETE -> NO_PART (0.002s)
+[2026-12-08 22:42:41] STATE -> READY
+[2026-12-08 22:42:41] MANUAL INSPECTION
+[2026-12-08 22:42:41] INSPECTION STARTED
+[2026-12-08 22:42:41] STATE -> INSPECTING
+[2026-12-08 22:43:39] STATE -> FAIL
+[2026-12-08 22:43:39] Result=FAIL Confidence=100.00% CycleTime=58.325s
+[2026-12-08 22:43:39] INSPECTION COMPLETE -> FAIL (58.325s)
+[2026-12-08 22:43:39] STATE -> READY
+[2026-12-08 22:43:39] MANUAL INSPECTION
+[2026-12-08 22:43:39] INSPECTION STARTED
+[2026-12-08 22:43:39] STATE -> INSPECTING
+[2026-12-08 22:44:04] STATE -> IDLE
+[2026-12-08 22:44:10] ==================================
+[2026-12-08 22:44:10] Rotary Visual Inspection Started
+[2026-12-08 22:44:10] Version 1.0
+[2026-12-08 22:44:10] ==================================
+[2026-12-08 22:44:10] System Initialization
+[2026-12-08 22:44:10] Settings Loaded
+[2026-12-08 22:44:16] Main Window Opened
+[2026-12-08 22:44:20] STATE -> CAMERA_READY
+[2026-12-08 22:44:37] STATE -> FAIL
+[2026-12-08 22:44:37] Result=FAIL Confidence=100.00% CycleTime=57.958s
+[2026-12-08 22:44:37] INSPECTION COMPLETE -> FAIL (57.958s)
+[2026-12-08 22:44:37] STATE -> READY
+[2026-12-08 22:44:37] MANUAL INSPECTION
+[2026-12-08 22:44:37] INSPECTION STARTED
+[2026-12-08 22:44:37] STATE -> INSPECTING
+[2026-12-08 22:45:40] STATE -> PASS
+[2026-12-08 22:45:40] Result=PASS Confidence=100.00% CycleTime=63.195s
+[2026-12-08 22:45:40] INSPECTION COMPLETE -> PASS (63.195s)
+[2026-12-08 22:45:40] STATE -> READY
+[2026-12-08 22:45:40] STATE -> IDLE
+[2026-12-08 22:45:45] STATE -> READY
+[2026-12-08 22:45:51] MANUAL INSPECTION
+[2026-12-08 22:45:51] INSPECTION STARTED
+[2026-12-08 22:45:51] STATE -> INSPECTING
+[2026-12-08 22:47:02] STATE -> FAIL
+[2026-12-08 22:47:02] Result=FAIL Confidence=25.32% CycleTime=70.162s
+[2026-12-08 22:47:02] INSPECTION COMPLETE -> FAIL (70.162s)
+[2026-12-08 22:47:02] STATE -> READY
+[2026-12-08 22:48:31] MANUAL INSPECTION
+[2026-12-08 22:48:31] INSPECTION STARTED
+[2026-12-08 22:48:31] STATE -> INSPECTING
+[2026-12-08 22:48:31] STATE -> FAIL
+[2026-12-08 22:48:31] Result=FAIL Confidence=4.43% CycleTime=0.221s
+[2026-12-08 22:48:31] INSPECTION COMPLETE -> FAIL (0.221s)
+[2026-12-08 22:48:31] STATE -> READY
+[2026-12-08 22:48:35] MANUAL INSPECTION
+[2026-12-08 22:48:35] INSPECTION STARTED
+[2026-12-08 22:48:35] STATE -> INSPECTING
+[2026-12-08 22:48:36] STATE -> FAIL
+[2026-12-08 22:48:36] Result=FAIL Confidence=3.03% CycleTime=0.266s
+[2026-12-08 22:48:36] INSPECTION COMPLETE -> FAIL (0.266s)
+[2026-12-08 22:48:36] STATE -> READY
+[2026-12-08 22:48:53] MANUAL INSPECTION
+[2026-12-08 22:48:53] INSPECTION STARTED
+[2026-12-08 22:48:53] STATE -> INSPECTING
+[2026-12-08 22:48:53] STATE -> FAIL
+[2026-12-08 22:48:53] Result=FAIL Confidence=7.69% CycleTime=0.213s
+[2026-12-08 22:48:53] INSPECTION COMPLETE -> FAIL (0.213s)
+[2026-12-08 22:48:53] STATE -> READY
+[2026-12-08 22:49:00] MANUAL INSPECTION
+[2026-12-08 22:49:00] INSPECTION STARTED
+[2026-12-08 22:49:00] STATE -> INSPECTING
+[2026-12-08 22:49:00] STATE -> FAIL
+[2026-12-08 22:49:00] Result=FAIL Confidence=10.99% CycleTime=0.205s
+[2026-12-08 22:49:00] INSPECTION COMPLETE -> FAIL (0.205s)
+[2026-12-08 22:49:00] STATE -> READY
+[2026-12-08 22:49:04] MANUAL INSPECTION
+[2026-12-08 22:49:04] INSPECTION STARTED
+[2026-12-08 22:49:04] STATE -> INSPECTING
+[2026-12-08 22:49:04] STATE -> FAIL
+[2026-12-08 22:49:04] Result=FAIL Confidence=10.61% CycleTime=0.222s
+[2026-12-08 22:49:04] INSPECTION COMPLETE -> FAIL (0.222s)
+[2026-12-08 22:49:04] STATE -> READY
+[2026-12-08 22:49:27] MANUAL INSPECTION
+[2026-12-08 22:49:27] INSPECTION STARTED
+[2026-12-08 22:49:27] STATE -> INSPECTING
+[2026-12-08 22:49:28] STATE -> FAIL
+[2026-12-08 22:49:28] Result=FAIL Confidence=18.79% CycleTime=1.331s
+[2026-12-08 22:49:28] INSPECTION COMPLETE -> FAIL (1.331s)
+[2026-12-08 22:49:28] STATE -> READY
+[2026-12-08 22:49:34] MANUAL INSPECTION
+[2026-12-08 22:49:34] INSPECTION STARTED
+[2026-12-08 22:49:34] STATE -> INSPECTING
+[2026-12-08 22:49:36] STATE -> FAIL
+[2026-12-08 22:49:36] Result=FAIL Confidence=12.12% CycleTime=1.750s
+[2026-12-08 22:49:36] INSPECTION COMPLETE -> FAIL (1.750s)
+[2026-12-08 22:49:36] STATE -> READY
+[2026-12-08 22:50:57] STATE -> IDLE
+[2026-12-08 22:53:04] ==================================
+[2026-12-08 22:53:04] Rotary Visual Inspection Started
+[2026-12-08 22:53:04] Version 1.0
+[2026-12-08 22:53:04] ==================================
+[2026-12-08 22:53:04] System Initialization
+[2026-12-08 22:53:04] Settings Loaded
+[2026-12-08 22:53:07] Main Window Opened
+[2026-12-08 22:53:09] STATE -> CAMERA_READY
+[2026-12-08 22:57:34] STATE -> IDLE
+[2026-12-08 23:09:09] ==================================
+[2026-12-08 23:09:09] Rotary Visual Inspection Started
+[2026-12-08 23:09:09] Version 1.0
+[2026-12-08 23:09:09] ==================================
+[2026-12-08 23:09:09] System Initialization
+[2026-12-08 23:09:09] Settings Loaded
+[2026-12-08 23:09:12] Main Window Opened
+[2026-12-08 23:09:15] STATE -> CAMERA_READY
+[2026-12-08 23:12:18] STATE -> READY
+[2026-12-08 23:12:23] MANUAL INSPECTION
+[2026-12-08 23:12:23] INSPECTION STARTED
+[2026-12-08 23:12:23] STATE -> INSPECTING
+[2026-12-08 23:12:24] STATE -> FAIL
+[2026-12-08 23:12:24] Result=FAIL Confidence=84.01% CycleTime=0.080s
+[2026-12-08 23:12:24] INSPECTION COMPLETE -> FAIL (0.080s)
+[2026-12-08 23:12:24] STATE -> READY
+[2026-12-08 23:12:52] MANUAL INSPECTION
+[2026-12-08 23:12:52] INSPECTION STARTED
+[2026-12-08 23:12:52] STATE -> INSPECTING
+[2026-12-08 23:12:52] STATE -> FAIL
+[2026-12-08 23:12:52] Result=FAIL Confidence=85.37% CycleTime=0.066s
+[2026-12-08 23:12:52] INSPECTION COMPLETE -> FAIL (0.066s)
+[2026-12-08 23:12:52] STATE -> READY
+[2026-12-08 23:13:53] MANUAL INSPECTION
+[2026-12-08 23:13:53] INSPECTION STARTED
+[2026-12-08 23:13:53] STATE -> INSPECTING
+[2026-12-08 23:13:53] STATE -> FAIL
+[2026-12-08 23:13:53] Result=FAIL Confidence=75.39% CycleTime=0.075s
+[2026-12-08 23:13:53] INSPECTION COMPLETE -> FAIL (0.075s)
+[2026-12-08 23:13:53] STATE -> READY
+[2026-12-08 23:14:57] MANUAL INSPECTION
+[2026-12-08 23:14:57] INSPECTION STARTED
+[2026-12-08 23:14:57] STATE -> INSPECTING
+[2026-12-08 23:14:57] STATE -> FAIL
+[2026-12-08 23:14:57] Result=FAIL Confidence=81.80% CycleTime=0.086s
+[2026-12-08 23:14:57] INSPECTION COMPLETE -> FAIL (0.086s)
+[2026-12-08 23:14:57] STATE -> READY
+[2026-12-08 23:15:11] MANUAL INSPECTION
+[2026-12-08 23:15:11] INSPECTION STARTED
+[2026-12-08 23:15:11] STATE -> INSPECTING
+[2026-12-08 23:15:11] STATE -> NO_PART
+[2026-12-08 23:15:11] Result=NO_PART Confidence=0.00% CycleTime=0.075s
+[2026-12-08 23:15:11] INSPECTION COMPLETE -> NO_PART (0.075s)
+[2026-12-08 23:15:11] STATE -> READY
+[2026-12-08 23:16:06] MANUAL INSPECTION
+[2026-12-08 23:16:06] INSPECTION STARTED
+[2026-12-08 23:16:06] STATE -> INSPECTING
+[2026-12-08 23:16:06] STATE -> FAIL
+[2026-12-08 23:16:06] Result=FAIL Confidence=78.22% CycleTime=0.114s
+[2026-12-08 23:16:06] INSPECTION COMPLETE -> FAIL (0.114s)
+[2026-12-08 23:16:06] STATE -> READY
+[2026-12-08 23:17:16] MANUAL INSPECTION
+[2026-12-08 23:17:16] INSPECTION STARTED
+[2026-12-08 23:17:16] STATE -> INSPECTING
+[2026-12-08 23:17:16] STATE -> PASS
+[2026-12-08 23:17:16] Result=PASS Confidence=80.59% CycleTime=0.055s
+[2026-12-08 23:17:16] INSPECTION COMPLETE -> PASS (0.055s)
+[2026-12-08 23:17:16] STATE -> READY
+[2026-12-08 23:17:34] MANUAL INSPECTION
+[2026-12-08 23:17:34] INSPECTION STARTED
+[2026-12-08 23:17:34] STATE -> INSPECTING
+[2026-12-08 23:17:34] STATE -> PASS
+[2026-12-08 23:17:34] Result=PASS Confidence=92.19% CycleTime=0.099s
+[2026-12-08 23:17:34] INSPECTION COMPLETE -> PASS (0.099s)
+[2026-12-08 23:17:34] STATE -> READY
+[2026-12-08 23:17:36] MANUAL INSPECTION
+[2026-12-08 23:17:36] INSPECTION STARTED
+[2026-12-08 23:17:36] STATE -> INSPECTING
+[2026-12-08 23:17:36] STATE -> PASS
+[2026-12-08 23:17:36] Result=PASS Confidence=92.37% CycleTime=0.096s
+[2026-12-08 23:17:36] INSPECTION COMPLETE -> PASS (0.096s)
+[2026-12-08 23:17:36] STATE -> READY
+[2026-12-08 23:18:00] MANUAL INSPECTION
+[2026-12-08 23:18:00] INSPECTION STARTED
+[2026-12-08 23:18:00] STATE -> INSPECTING
+[2026-12-08 23:18:01] STATE -> PASS
+[2026-12-08 23:18:01] Result=PASS Confidence=63.73% CycleTime=0.090s
+[2026-12-08 23:18:01] INSPECTION COMPLETE -> PASS (0.090s)
+[2026-12-08 23:18:01] STATE -> READY
+[2026-12-08 23:18:03] MANUAL INSPECTION
+[2026-12-08 23:18:03] INSPECTION STARTED
+[2026-12-08 23:18:03] STATE -> INSPECTING
+[2026-12-08 23:18:03] STATE -> PASS
+[2026-12-08 23:18:03] Result=PASS Confidence=70.16% CycleTime=0.107s
+[2026-12-08 23:18:03] INSPECTION COMPLETE -> PASS (0.107s)
+[2026-12-08 23:18:04] STATE -> READY
+[2026-12-08 23:18:06] MANUAL INSPECTION
+[2026-12-08 23:18:06] INSPECTION STARTED
+[2026-12-08 23:18:06] STATE -> INSPECTING
+[2026-12-08 23:18:06] STATE -> NO_PART
+[2026-12-08 23:18:06] Result=NO_PART Confidence=0.00% CycleTime=0.080s
+[2026-12-08 23:18:06] INSPECTION COMPLETE -> NO_PART (0.080s)
+[2026-12-08 23:18:06] STATE -> READY
+[2026-12-08 23:18:22] MANUAL INSPECTION
+[2026-12-08 23:18:22] INSPECTION STARTED
+[2026-12-08 23:18:22] STATE -> INSPECTING
+[2026-12-08 23:18:22] STATE -> FAIL
+[2026-12-08 23:18:22] Result=FAIL Confidence=76.25% CycleTime=0.092s
+[2026-12-08 23:18:22] INSPECTION COMPLETE -> FAIL (0.092s)
+[2026-12-08 23:18:22] STATE -> READY
+[2026-12-08 23:18:33] MANUAL INSPECTION
+[2026-12-08 23:18:33] INSPECTION STARTED
+[2026-12-08 23:18:33] STATE -> INSPECTING
+[2026-12-08 23:18:34] STATE -> PASS
+[2026-12-08 23:18:34] Result=PASS Confidence=76.17% CycleTime=0.134s
+[2026-12-08 23:18:34] INSPECTION COMPLETE -> PASS (0.134s)
+[2026-12-08 23:18:34] STATE -> READY
+[2026-12-08 23:23:56] MANUAL INSPECTION
+[2026-12-08 23:23:56] INSPECTION STARTED
+[2026-12-08 23:23:56] STATE -> INSPECTING
+[2026-12-08 23:23:56] STATE -> PASS
+[2026-12-08 23:23:56] Result=PASS Confidence=88.81% CycleTime=0.147s
+[2026-12-08 23:23:56] INSPECTION COMPLETE -> PASS (0.147s)
+[2026-12-08 23:23:56] STATE -> READY
+[2026-12-08 23:24:02] MANUAL INSPECTION
+[2026-12-08 23:24:02] INSPECTION STARTED
+[2026-12-08 23:24:02] STATE -> INSPECTING
+[2026-12-08 23:24:02] STATE -> PASS
+[2026-12-08 23:24:02] Result=PASS Confidence=72.73% CycleTime=0.194s
+[2026-12-08 23:24:02] INSPECTION COMPLETE -> PASS (0.194s)
+[2026-12-08 23:24:02] STATE -> READY
+[2026-12-08 23:25:53] STATE -> IDLE
+[2026-12-08 23:26:54] ==================================
+[2026-12-08 23:26:54] Rotary Visual Inspection Started
+[2026-12-08 23:26:54] Version 1.0
+[2026-12-08 23:26:54] ==================================
+[2026-12-08 23:26:54] System Initialization
+[2026-12-08 23:26:54] Settings Loaded
+[2026-12-08 23:26:57] Main Window Opened
+[2026-12-08 23:27:01] STATE -> CAMERA_READY
+[2026-12-08 23:28:58] STATE -> IDLE
+[2026-12-08 23:29:08] ==================================
+[2026-12-08 23:29:08] Rotary Visual Inspection Started
+[2026-12-08 23:29:08] Version 1.0
+[2026-12-08 23:29:08] ==================================
+[2026-12-08 23:29:08] System Initialization
+[2026-12-08 23:29:08] Settings Loaded
+[2026-12-08 23:29:12] Main Window Opened
+[2026-12-08 23:29:16] STATE -> CAMERA_READY
+[2026-12-08 23:56:21] STATE -> IDLE
+[2026-12-08 23:56:29] ==================================
+[2026-12-08 23:56:29] Rotary Visual Inspection Started
+[2026-12-08 23:56:29] Version 1.0
+[2026-12-08 23:56:29] ==================================
+[2026-12-08 23:56:29] System Initialization
+[2026-12-08 23:56:29] Settings Loaded
+[2026-12-08 23:56:33] Main Window Opened
+[2026-12-08 23:56:36] STATE -> CAMERA_READY

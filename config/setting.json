@@ -1,0 +1,49 @@
+{
+    "camera":
+    {
+        "port":0,
+        "brightness":50,
+        "contrast":50,
+        "exposure":-6
+    },
+
+    "serial":
+    {
+        "port":"",
+        "baudrate":115200
+    },
+
+    "stepper":
+    {
+        "position1":0,
+        "position2":1000,
+        "position3":2000,
+        "position4":3000,
+        "position5":4000,
+        "position6":5000
+    },
+
+    "servo1":
+    {
+        "position1":90,
+        "position2":180
+    },
+
+    "servo2":
+    {
+        "position1":90,
+        "position2":180
+    },
+
+    "servo3":
+    {
+        "position1":90,
+        "position2":180
+    },
+
+    "servo4":
+    {
+        "position1":90,
+        "position2":180
+    }
+}

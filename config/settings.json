@@ -1,0 +1,56 @@
+{
+    "camera": {
+        "port": 1,
+        "width": 1280,
+        "height": 720,
+        "brightness": 100,
+        "contrast": 9,
+        "exposure": -1,
+        "auto_exposure": true,
+        "gain": 0,
+        "saturation": 64,
+        "sharpness": 52,
+        "gamma": 37,
+        "focus": 0,
+        "zoom": 16,
+        "fps": 30
+    },
+    "serial": {
+        "port": "COM11",
+        "baudrate": 9600
+    },
+    "stepper": {
+        "home": 0,
+        "position1": 0,
+        "position2": 986,
+        "position3": 2000,
+        "position4": 3000,
+        "position5": 4000,
+        "position6": 5000
+    },
+    "servo1": {
+        "position1": 0,
+        "position2": 180
+    },
+    "servo2": {
+        "position1": 90,
+        "position2": 180
+    },
+    "servo3": {
+        "position1": 90,
+        "position2": 180
+    },
+    "servo4": {
+        "position1": 90,
+        "position2": 172
+    },
+    "roi": {
+        "x": 310,
+        "y": 122,
+        "width": 692,
+        "height": 489
+    },
+    "recipe": {
+        "current": "Default"
+    }
+}
